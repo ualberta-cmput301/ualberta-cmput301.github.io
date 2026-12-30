@@ -16,23 +16,22 @@ summary: Lecture, Labs, Contact Information, Lecturer, Teaching Assistants, Cour
 **![][image1]**
 
 **CMPUT 301: Introduction to Software Engineering**  
-**Sections: A1, EA1, A2, EA2, A3, EA3**  
-**Fall 2026**
+**Sections: B1, EB1, B2, EB2**  
+**Winter 2027**
 
-**Instructor:** Hazel Campbell  
+**Instructor:** Zhou Yang  
 **Office:**	UComm   
-**E-mail:** [hazelcam@ualberta.ca](mailto:hazelcam@ualberta.ca)   
+**E-mail:** [zy25@ualberta.ca](mailto:zy25@ualberta.ca)   
     - ALL email must include CMPUT301 in the subject line
 
 **Office Hours: Immediately after class and by appointment** 
 
 **Lecture Room & Time:**  
-LEC A1/EA1 \- VVC 2-215 (MWF 10:00am \- 10:50am)  
-LEC A2/EA2 \- VVC 2-215 (MWF 11:00am \- 11:50am)  
+LEC B2/EB2 \- NRE 2-003 (MWF 11:00am \- 11:50am)  
 
-**Instructor:** Abram Hindle  
-**Office:**	UComm  
-**E-mail:** [hindle1@ualberta.ca](mailto:hindle1@ualberta.ca)  
+**Instructor:** Henry Tang  
+**Office:**	UComm
+**E-mail:** [hktang@ualberta.ca](mailto:hktang@ualberta.ca)  
     - ALL email must include CMPUT301 in the subject line
 
 **Web Page**: [https://softwareprocess.ca/](https://softwareprocess.ca/)  
@@ -40,7 +39,7 @@ LEC A2/EA2 \- VVC 2-215 (MWF 11:00am \- 11:50am)
 **Office Hours: Immediately after class and by appointment** 
 
 **Lecture Room & Time:**  
-LEC A3/EA3 \- ETLC E1-017 (MWF 12:00pm \- 12:50pm)  
+LEC B1/EB1 \- CCIS L2-190 (MWF 10:00am \- 10:50am)  
 
 **Teaching Assistant(s):** Available on the course webpage  
 
@@ -107,7 +106,7 @@ Students must choose to opt out by each term's [registration deadline (i.e., add
 See the resources page on the course webpage.
 
 **Course Schedule & Assigned Readings:**  
-See the online live schedule [here.](https://canvas.ualberta.ca/courses/36448/modules/items/4020614)
+See the online live schedule [here.](https://canvas.ualberta.ca/courses/39138/modules)
 
 **Other Course Fees:**  
 Students will be required to use the online service Firebase in order to complete the coursework and course project. The expected fees are $0, however, Firebase may assess fees if storage, bandwidth, user, or operation limits are exceeded, watch your account usage. One member of the group will be required to supply payment information. It is the responsibility of the student to pay for any Firebase charges. If you are unable to pay these fees, you must contact your TA and instructor immediately. You might need a credit card.
@@ -139,14 +138,7 @@ Except in case for bad weather or some emergency, lectures are in-person.
 
 **Recordings of Synchronous Activities:**
 
-A1/A2:
-
-* Please note that class times for this course will be recorded. Recordings of this course will be post to allow students to catch up on missed lectures due to illness and review for exams. Recordings will be disclosed to other students enrolled in this section of the class and University of Alberta instructors, chairs, deans, and decision makers, officers, etc. upon request.
-* Recordings of this course are to be used by students for the purposes of exam review prior to exams, and review by students with an excused absence or relevant accomodation only.
-* Students have the right to not participate in the recording and are advised to turn off their cameras and audio prior to the recording, but students can still participate in the text-based chat. It is recommended that students remove all identifiable and personal belongings from the space in which they will be participating.  
-* Recordings will be made available until the day before the final exam, and accessible on Canvas. Please direct any questions about this collection to the instructor of the course.
-
-A3: There are no recordings.
+There are no recordings.
 
 **Home-based Lab Activities:**  
 As part of the learning experience in this course, you will be required to undertake certain activities in or around your place of residence, To ensure that you undertake the activity safely and fully informed of the risks, please review the University of Alberta's [Remote Learning Lab-Based Assignment Information Advisory](https://www.ualberta.ca/en/finance-procurement-planning/media-library/insurance-risk-assessment/remote-learning-lab-based-assignment-information-advisory.pdf). If you have questions or concerns, contact your instructor.
@@ -166,8 +158,7 @@ As part of the learning experience in this course, you will be required to under
 | Project Part 2 | 5% | Teamwork | \~ Week 8 -  2026-10-20 5pm|
 | Project Part 3 | 10% | Teamwork | \~ Week 10 - 2026-11-06 5pm |
 | Project Part 4 | 16% | Teamwork | \~ Week 14 - 2026-11-30 5pm |
-| Midterms | 15% × 1 = 15% | Confidential | MT1: October 16 |
-| Final    | 30% × 1 = 30% | Confidential | Don't know |
+| Midterms | 15% × 3 = 45% | Confidential | MT1: January 27 <br> MT2: March 10 <br> MT3: April 7 |
 
 For courses with a Final Exam, students must verify the date of the Final Exam on Bear Tracks when the Final Exam Schedule is posted. 
 
@@ -179,10 +170,15 @@ The scores shown on Canvas are not accurate.
 
 50 minute exam sessions at:
 
-- Midterm 1 - Friday, October 16, 2026
-  - A1/EA1: 10:00 AM
-  - A2/EA2: 11:00 AM
-  - A3/EA3: 12:00 PM (noon)
+- Midterm 1 - Wednesday, January 27, 2027
+  - B1/EB1: 10:00 AM
+  - B2/EB2: 11:00 AM
+-  Midterm 2 - Wednesday, March 10, 2027
+  - B1/EB1: 10:00 AM
+  - B2/EB2: 11:00 AM
+-  Midterm 3 - Wednesday, April 07, 2027
+  - B1/EB1: 10:00 AM
+  - B2/EB2: 11:00 AM
 
 
 **Re-examination:**   
@@ -323,19 +319,16 @@ Re-Evaluation of Term Work follows the [Computing Science department course poli
 However, clerical errors such as incorrectly computing or recording a mark may be raised at any time prior to 2 working days following the final exam. It is the student's responsibility to confirm that their term work has been recorded properly.
 
 
-<!-- old midterm 3 policy -->
-<!--
 
 **Additional information regarding missed Midterm Exams:**
 If Midterm 3 is missed, then it will be replaced by a deferred exam that will include an oral examination component. The time of this deferred + oral exam will be determined individually between student and instructor. 
 
--->
-
+<!--
 **Deferred Final Examination:**  
 A student who cannot write the final examination due to incapacitating illness, severe domestic affliction, or other compelling reasons can apply for a deferred final examination. Such an application must be made to the student's home Faculty Office within two working days of the missed exam and must be supported by appropriate documentation or a Statutory Declaration (see calendar on [Attendance](https://calendar.ualberta.ca/content.php?catoid=69&navoid=20927#attendance)). Deferred examinations are a privilege and not a right; there is no guarantee that a deferred examination will be granted. The Faculty may deny deferral requests in cases where less than 50% of term work has been completed. Misrepresentation of facts to gain a deferred examination is a serious breach of the [Student Academic Integrity Policy](https://www.ualberta.ca/en/alfresco/uappol/academic/student-academic-integrity/policy/student-academic-integrity-policy.pdf).  
 
 An approved deferred final examination may use an alternative format and may include an oral component. Deferred examinations will be held on February 1, 2027, between 10:00 a.m. and 5:00 p.m. Mountain Time. Individual start times will be assigned after the number of approved deferrals is known. Because the examination may include an oral component, students may be scheduled in separate time slots. All approved deferred final examinations for this course will be administered on this date.
-
+-->
 
 ---
 
@@ -633,7 +626,7 @@ Any typographical errors in this syllabus are subject to change and will be anno
 
 
 **Copyright**:
-
+* Dr. Zhou Yang and Mr. Henry Tang, Department of Computing Science, Faculty of Science, University of Alberta (2027). 
 * Dr. Abram Hindle and Dr. Hazel Victoria Campbell, Department of Computing Science, Faculty of Science, University of Alberta (2026).
 * Dr. Zhou Yang and Mr. Henry Tang, Department of Computing Science, Faculty of Science, University of Alberta (2026). 
 * Dr. Ken Wong, Department of Computing Science, Faculty of Science, University of Alberta (2023).
