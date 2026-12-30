@@ -1,5 +1,5 @@
-Title: Course Outline Fall 2026
-date: 2026-09-01
+Title: Course Outline Winter 2027
+date: 2026-12-30
 tags: outline, policy, grading, contact
 authors: Hazel Victoria Campbell, Abram Hindle, Henry Tang
 status: published
@@ -9,7 +9,7 @@ summary: Lecture, Labs, Contact Information, Lecturer, Teaching Assistants, Cour
 
 # WORK IN PROGRESS SYLLABUS (NOT FINALIZED)
 
-<h2>University of Alberta <br> CMPUT 301 - Introduction to Software Engineering <br> LEC A1 EA1 A2 EA2 A3 EA3 <br> Fall 2026</h2>
+<h2>University of Alberta <br> CMPUT 301 - Introduction to Software Engineering <br> LEC A1 EA1 A2 EA2 A3 EA3 <br> Winter 2027</h2>
 
 [TOC]
 
@@ -151,13 +151,13 @@ As part of the learning experience in this course, you will be required to under
 | :---- | ----- | ----- | ----- |
 | Participation | 8% | Consultation | Most Lectures |
 | Labs | 5% | Consultation | Fridays 5:00pm |
-| Assignment 0 | 1% | Consultation | \~ Week 3 - 2026-09-18 5pm  |
-| Project Part 0 | 1% | Teamwork | \~ Week 3 - 2026-09-18 5pm |
-| Assignment 1 | 8% | Consultation | \~ Week 5 - 2026-10-02 5pm|
-| Project Part 1 | 1% | Teamwork | \~ Week 5 - 2026-10-02 5pm |
-| Project Part 2 | 5% | Teamwork | \~ Week 8 -  2026-10-20 5pm|
-| Project Part 3 | 10% | Teamwork | \~ Week 10 - 2026-11-06 5pm |
-| Project Part 4 | 16% | Teamwork | \~ Week 14 - 2026-11-30 5pm |
+| Assignment 0 | 1% | Consultation | \~ Week 2 - 2027-01-15 5pm  |
+| Project Part 0 | 1% | Teamwork | \~ Week 3 - 2027-01-22 5pm |
+| Assignment 1 | 8% | Consultation | \~ Week 5 - 2027-02-01 5pm|
+| Project Part 1 | 1% | Teamwork | \~ Week 5 - 2027-01-29 5pm |
+| Project Part 2 | 5% | Teamwork | \~ Week 8 -  2027-02-12 5pm|
+| Project Part 3 | 10% | Teamwork | \~ Week 10 - 2027-03-05 5pm |
+| Project Part 4 | 16% | Teamwork | \~ Week 14 - 2027-03-29 5pm |
 | Midterms | 15% × 3 = 45% | Confidential | MT1: January 27 <br> MT2: March 10 <br> MT3: April 7 |
 
 For courses with a Final Exam, students must verify the date of the Final Exam on Bear Tracks when the Final Exam Schedule is posted. 
@@ -261,7 +261,7 @@ Student submissions may be processed through these tools to provide grading supp
 
 Gemini has been reviewed through the University’s Privacy and Security Assessment process and is approved for use in AI-assisted grading. If you are concerned about how your data is handled, I encourage you to reach out to me with questions or review the tool’s privacy documentation ([Gemini](https://www.ualberta.ca/en/information-services-and-technology/news/2026/expansion-of-gemini-tools.html)). The appeals process for grades remains unchanged and follows standard university procedures.  
 **Your Options**  
-If you are uncomfortable with your work being processed through AI-assisted tools, you may choose to opt out. To do so, please notify the instructors by email 2026-09-18. Your decision to opt out will be respected and will not negatively affect your standing in the course.   
+If you are uncomfortable with your work being processed through AI-assisted tools, you may choose to opt out. To do so, please notify the instructors by email 2027-01-22. Your decision to opt out will be respected and will not negatively affect your standing in the course.   
 **Feedback Transparency**  
 Your feedback will always state if the submission was graded by AI with the following:
 
