@@ -1,5 +1,5 @@
 Title: Project Part 3
-date: 2026-06-04
+date: 2026-12-30
 tags: projects, teams, grading
 authors: Abram Hindle, Michelle Deng, Raj Prasad
 status: published
@@ -50,8 +50,20 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 **9. Demonstration:**
 During your team's assigned lab section after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
 
-**10. Tool use:**
-Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+**10. Process and Collaboration:**
+All team members must participate meaningfully, with evidence of individual contributions documented through GitHub activity and demonstrated during sprint reviews with their TA mentor.
+
+Teams must use GitHub consistently to share deliverables, track issues, and manage tasks. Team members must regularly review each other's work, including code and other project deliverables, and address any feedback. Evidence of these reviews should be documented on GitHub.
+
+Sprint reviews are at the heart of the process: each team member must demonstrate tangible progress and be able to explain their individual contributions, including work completed with the assistance of AI tools.
+
+**AI Use:** Students must follow the course syllabus regarding the citation and acknowledgment of AI-generated content. All AI transcripts related to the project must be recorded and stored (as JSON/markdown), shared with team members, and made available to the TA mentor upon request. 
+
+Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human-readable. Excessively verbose or unreviewed AI-generated content is not acceptable. Students must be able to explain and provide evidence of their understanding and contributions during sprint reviews. 
+
+**Students are responsible for providing evidence of their contributions and demonstrating an understanding of the work they submit.** An inability to provide sufficient evidence or explain submitted work may result in an unsatisfactory evaluation for this deliverable.
+
+***An unsatisfactory evaluation for this deliverable may result in an unsatisfactory evaluation for the entire project part.***
 
 There must be consistency across the deliverables at this checkpoint.
 

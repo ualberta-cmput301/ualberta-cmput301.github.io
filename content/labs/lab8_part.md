@@ -13,7 +13,7 @@ summary: Lab 8 Instructions
 # Lab 8 Instructions 
 
 - Go over [Lab 8 Slides]({attach}slides/2026-Lab%208%20Slides.pdf)
-- Fork and clone the [Lab 8 GitHub Repo](https://github.com/cmput301-f26/lab-08) for your Canvas submission.
+- Fork and clone the [Lab 8 GitHub Repo](https://github.com/cmput301-w27/lab-08) for your Canvas submission.
   This repo includes:
     - Walkthrough instructions
     - Participation exercise instructions

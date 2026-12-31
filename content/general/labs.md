@@ -1,7 +1,7 @@
 Title: Labs
-date: 2024-01-06
+date: 2026-12-30
 tags: labs, policy, grading
-authors: Hazel Victoria Campbell
+authors: Hazel Victoria Campbell, Raj Prasad
 status: published
 summary: Lab Procedure, Lab Assignments, Lab Marking
 
@@ -70,3 +70,11 @@ Given `N` total labs, count the number of sufficiently complete labs (`M`), calc
 * Excellent 5: Write more than 80% of labs
 
 You only get credit for labs in your own section.
+
+## AI Use
+
+Students must follow the course syllabus regarding the citation and acknowledgment of AI-generated content. All AI transcripts related to the lab must be recorded and stored (as JSON/markdown).
+
+Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human-readable.
+
+Students must be able to explain their submitted work and provide **evidence of their individual contributions and understanding** when requested. Excessively verbose, unreviewed, or unexplained AI-generated content is not acceptable.

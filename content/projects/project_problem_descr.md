@@ -1,5 +1,5 @@
 Title: Project Problem Description
-date: 2026-06-02
+date: 2026-12-27
 tags: projects, teams, grading
 authors: Abram Hindle, Michelle Deng, Raj Prasad
 status: published
@@ -10,82 +10,104 @@ summary: Project Problem Description
 
 Warning: This is subject to change!
 
-## **Campsite Reservation System Application**
+## **Hotel Reservation System Application**
 
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
 
 ## **Description:**
 
-Campsites are vital to Alberta tourism. This province is home to five spectacular national parks and people love to visit them. Campsites are hard to reserve and even harder when you have to book them so far in advance. Furthermore, they are all spread out across different websites and applications.
+Hotels often rely on third-party booking platforms to manage reservations. This can be convenient, but it can also be expensive. What if a hotel owner wants their own app instead? Maybe they want to avoid extra platform fees. Maybe they want more control. Maybe they just want guests to book directly with them. 
 
-We want a mobile application where people can make reservations at campsites that are popular and fill up fast. We want to allow people with limitations such as work, disability, etc. to be able to sign up for these events fairly and not have to sit refreshing a webpage until they can get a chance at reserving a spot.
+We want a mobile application where people can search for hotels and reserve rooms directly. Some hotel rooms are especially popular, such as exclusive suites. Hotels can also be very busy during festivals, conferences, and holidays. We want to give guests a fair chance to reserve a room without having to sit refreshing a webpage.
 
-How? Lottery! If I am a busy campsite owner, I will post my campsite or campsites for a block of time and I will let everyone join the waiting list for a period of a week. After the week is up, I will ask the system to choose 5 people to reserve in a first-come first-serve basis. The system will then notify the people. If they say no they do not want to reserve, they are free to do so. I can monitor the progress and then access to the final list of everyone who reserves. 
+How? Lottery! If I work at a hotel, I can offer an exclusive suite through a lottery or put several rooms in a lottery for a busy weekend. I can let guests join the waiting list for a week. After the week is up, the system will randomly select guests and notify them. The selected guests have a limited time to confirm their reservations. If they decide they do not want the room, they can always decline. I can monitor the progress and view the final list of guests who reserved rooms. Rooms offered through a lottery cannot be reserved directly for those dates while the lottery and its booking period are active.
 
-Lottery systems are great because you don’t have to be first to get a chance to go, you just have to say you are interested and if you’re lucky you will be offered a chance. This gives people who need the time, the time to sign up properly without a time pressure. Accessibility!
+The application should also help hotel staff run the hotel day to day. Hotel staff can manage hotel information, room listings, reservations, and room lotteries. They can also check guests in and out, assign rooms, update room status, and send notifications. Admins can manage user accounts, review logs, and remove content that violates app policy.
 
 ## **Features:**
 
-1. Pooling System:
+1. Room Reservation System:
 
-    + Campsite owners can draw from a waiting list of interested entrants to reserve their stay at the campsite.
+    + Guests can reserve available hotel rooms directly through the app.
+    + Guests can view current and past reservations.
+    + Guests can cancel a reservation.
 
 2. Availability Schedule:
 
-    + A calendar view of availability set by a campsite owner for their campsite.
-    + Used by entrants to reserve on a first-come first-served basis.
+    + Guests can search for available rooms based on location, dates, number of rooms, and number of guests.
+    + Hotel staff can view room availability for a date or range of dates.
 
-3. QR Code Scanning:
+3. Room Lottery System:
 
-    + Entrants can scan QR promotional code to view details about the campsite and also join the waiting list for an active lottery.
+    + Hotel staff can offer rooms through a lottery for special rooms or high demand dates.
+    + Guests can join and leave lotteries.
+    + The system can randomly select lottery winners.
 
-4. Firebase Integration:
+4. Real-Time Room Status Updates:
 
-    + Utilize Firebase for storing campsite details, reservation lists, and real-time status updates.
+    + Hotel staff can view and update room status, such as occupied, dirty, clean, or out of service.
 
-5. Multi-User Interaction:
+5. Guest Check-In and Check-Out:
 
-    + Distinguish between entrants, campsite owners, and admin with special roles and privileges granted to each actor.
+    + Hotel staff can assign rooms to guests and manage check-in and check-out.
 
-6. Image Upload:
+6. QR Code Scanning:
 
-    + Allow campsite owners to upload promo images.
-    + Allow entrants to upload profile images.
+    + Guests can scan promotional QR codes to view hotel or room details and join an active lottery.
 
-7. Geolocation Support:
+7. Firebase Integration:
 
-    + Be able to attach a geolocation to the campsite listing. This is the location provided by the campsite owner.
-    + Entrants can view the campsite location by its geolocation on a map.
+    + Utilize Firebase for storing hotel details, guest profiles, reservations, lottery information, notifications, room status updates, ratings, and uploaded images.
+
+8. Multi-User Interaction:
+
+    + Distinguish between guests, hotel staff, and admins with different roles and privileges.
+
+9. Image Upload:
+
+    + Hotel staff can upload hotel and room images.
+    + Guests can upload profile images.
+
+10. Notifications:
+
+    + Guests can receive notifications about reservations, cancellations, lottery results, and availability changes from staff.
+    + Hotel staff can send notifications to guests.
+
+11. Ratings:
+
+    + Guests can leave ratings for hotels they stayed in.
 
 **Scenario:**
 
-1. I want to reserve a campsite near Banff so I can go rock climbing. I go to the University of Alberta Van Vliet Complex and see that a poster for a campsite in the Banff National Park area. I scan the QR code and view the campsite listing in the app. I see they have listed availability for the dates I am looking to go and an active lottery for 2 more days. So, I click join waiting list. 2 days later, I was selected by the lottery to book. When I go to book, I see that the campsite has been booked for those dates I wanted. Since the dates I wanted were booked, I click decline on the lottery. Boo.
+1. I am travelling to Edmonton for a weekend conference in two weeks and I need a hotel room. I open the hotel reservation app and search for hotels by location and dates. I filter by number of guests and number of rooms. The app shows a list of hotels available for booking, including the starting price for each hotel. I find a hotel I like, but the rooms for that weekend are only available through a lottery. I view the hotel details and join the lottery. Two days later, I receive a notification that I won. I open the app, select an available room, and confirm my reservation before the booking deadline. I receive a confirmation and download a record of my reservation. Yippee!
 
-2. I own a campsite in the Hinton-Grande Cache area. The campsite can accommodate up to 8 people and it includes an outdoor cookhouse and an on-site tennis court. I register my campsite in the app and enter that it is available for the weekends in May 2027. The price is $65 per night. I click publish. Then, I create a campsite lottery listing for the weekends in May. People can also scan the automatically generated QR code to view the listing with details about the campsite and join the waiting list. 
+2. I work at the front desk of a hotel. A guest calls about their reservation for today, so I open the app and search for their incoming reservation by last name. I check the guest information and pre-assign them to a clean available room. After the guest checks out, I update the room status to dirty so housekeeping knows the room needs to be cleaned. When housekeeping finishes, the room status is updated to clean and the room becomes available for another guest.
 
-3. I want to reserve for a stay in Jasper National Park for 2 nights for me and my friends. I open the app, filter campsites by date and location, and see they have a Jasper campsite listed during those dates. However, the campsite I wanted has no available lottery. I keep browsing and find other campsites that have active lotteries. I join waiting list for a few campsites. I get a notification that I won and a campsite is available to book, and I reserve it. Later, there is a forest fire warning in the campsite area. I look on the app and notice my reservation was rejected by the owner and I got a refund. Phew!
+3. I manage a small hotel near Jasper and want guests to book directly with us instead of through a third-party booking website. Summer is coming up, so I open the app and update the hotel description, check-in time, check-out time, room prices, and room images. I add a few rooms coming back from 'out of service' status and make sure the available rooms are visible to guests searching for summer dates. Later, I check the incoming reservations and notice that one uploaded image is outdated, so I remove it and upload a newer one. Now guests can see the correct hotel information and reserve rooms directly through our app. 
 
 **Actors:**
 
-+ Entrant: Someone, on behalf of a group, who declares their interest in reserving a campsite  
++ Guest: A person who searches for hotels, reserves rooms, manages reservations, and participates in the lottery system.
 
-+ Campsite Owner: The person or organization that creates and manages campsite listings
++ Hotel Staff: A person who manages hotel information, rooms, reservations, lotteries, guest profiles, room status, and guest notifications.
 
-+ Administrator: The entity that administers and moderates the application infrastructure
++ Admin: A person who manages user accounts, reviews logs, and removes content that violates app policy.
 
 **Glossary:**
 
 + QR Code: A scannable code, either a barcode, a QR code, or other code scannable by QR code scanning libraries
 
-+ Waiting List: A list of entrants who show interest in a specific campsite listing
++ Hotel: A listing that includes hotel name, location, description, available rooms, images, policies, check-in time, and check-out time
 
-+ Sign Up : An action of registering/confirming for a campsite when successfully selected
++ Room: A hotel room that can be reserved. It has a room type, description, price, capacity, status, optional image, and availability.
 
-+ Reserve: An action of confirming a campsite reservation opportunity 
++ Reservation: A confirmed booking for one or more hotel rooms during a selected date range.
 
-+ Profile : A screen on the application that holds information about an entrant
++ Waiting List: A list of guests who have entered a specific room lottery.
 
-+ Campsite: A name, location, maximum occupancy, price, rating, optional promotional image, rules and cancellation policy, availability, and campsite owner
++ Lottery: A system that randomly selects guests from a waiting list for a chance to reserve a room.
+
++ Profile: A screen on the application that holds information about a guest
 
 **User Stories:**
 
@@ -95,172 +117,184 @@ As a (role), I want (goal).
 
 These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
 
-**UPDATE**: New requirements have been introduced for the final project part and are highlighted in <mark style="background-color: lightblue">light blue</mark>.
+**Guest:**
 
-**User:**
+US 01.01.01 As a guest, I want to search for hotels by keyword.
 
-US 01.01.01 As an entrant, I want to search for campsites.
+US 01.01.02 As a guest, I want to filter rooms by location, dates, number of rooms, and number of people.
 
-US 01.01.02 As an entrant, I want to filter campsites by location, date, and number of guests.
+<!-- <mark style="background-color: lightblue">US 01.01.03 As a guest, I want to optionally filter rooms by price range.</mark> -->
 
-US 01.01.03 As an entrant, I want to see a list of campsites based on my filters.
+US 01.01.04 As a guest, I want to see a list of hotels available for booking based on my filters.
 
-US 01.01.04 As an entrant, I want to see campsite summary information including name, location, maximum occupancy, and rating.
+US 01.01.05 As a guest, I want to see the starting price for each hotel in the list of available hotels.
 
-US 01.01.05 As an entrant, I want to see details of a campsite.
+US 01.01.06 As a guest, I want to see a map of hotels available for booking based on my filters.
 
-US 01.01.06 As an entrant, I want to join an active lottery from the campsite details screen.
+US 01.02.01 As a guest, I want to select a hotel to see a list of rooms available at that hotel.
 
-US 01.02.01 As an entrant, I want to join the waiting list for a campsite lottery.
+US 01.02.02 As a guest, I want to see hotel room details.
 
-US 01.02.02 As an entrant, I want to leave the waiting list for a campsite lottery.
+US 01.02.03 As a guest, I want to see room price, description, check-in time, and check-out time.
 
-US 01.03.01 As an entrant, I want to receive a notification when I win the campsite lottery.
+US 01.02.04 As a guest, I want to join an active lottery from the hotel details page.
 
-US 01.03.02 As an entrant, I want to receive a notification when I lose the campsite lottery.
+US 01.03.01 As a guest, I want to view hotel details by scanning a promotional QR code.
 
-US 01.04.01 As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for.
+US 01.04.01 As a guest, I want to reserve a room.
 
-US 01.04.02 As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want.
+US 01.04.02 As a guest, I want to reserve a room from its details page.
 
-US 01.04.03 As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.
+US 01.04.03 As a guest, I want to cancel my reservation.
 
-US 01.05.01 As an entrant, I want to receive confirmation of my campsite reservation.
+US 01.05.01 As a guest, I want to provide personal information when reserving a room.
 
-US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+US 01.06.01 As a guest, I want to receive a notification when I have successfully reserved a room.
 
-US 01.06.01 As an entrant, I want to view a list of my active reservations.
+US 01.07.01 As a guest, I want to download a record of my reservation.
 
-US 01.06.02 As an entrant, I want to view a list of my past reservations.
+US 01.08.01 As a guest, I want to view a list of all my current reservations.
 
-US 01.07.01 As an entrant, I want to cancel my campsite reservation.
+US 01.08.02 As a guest, I want to view a list of all my past reservations.
 
-US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+US 01.09.01 As a guest, I want to join a room lottery.
 
-US 01.07.03 As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile.
+US 01.09.02 As a guest, I want to leave a room lottery I joined.
 
-US 01.08.01 As an entrant, I want to delete my profile.
+US 01.09.03 As a guest, I want to receive a notification if I win the lottery.
 
-<mark style="background-color: lightblue">US 01.08.02 As an entrant, I want to add, update, or remove my profile image.</mark>
+US 01.09.04 As a guest, I want to receive a notification if I do not win the lottery.
 
-US 01.09.01 As an entrant, I want to be identified by my device, so that I do not have to use a username and password.
+US 01.09.05 As a guest, I want to reserve a room after winning the lottery.
 
-US 01.10.01 As an entrant, I want to opt out of receiving notifications.
+US 01.09.06 As a guest, I want to decline my chance to reserve a room.
 
-US 01.11.01 As an entrant, I want to see the app policy and guidelines.
+US 01.10.01 As a guest, I want to opt out of notifications.
 
-US 01.12.01 As an entrant, I want to view campsite details by scanning the promotional QR code.
+US 01.11.01 As a guest, I want to edit my profile.
 
-US 01.13.01 As an entrant, I want to give a rating for a campsite.
+US 01.11.02 As a guest, I want to add a name, email, and phone number to my profile.
 
-<mark style="background-color: lightblue">US 01.13.02 As an entrant, I want to post a review for a campsite.</mark>
+US 01.11.03 As a guest, I want to request to delete my profile.
 
-<mark style="background-color: lightblue">US 01.14.01 As an entrant, I want to message the campsite owner for a reservation that I have.</mark>
+<!-- <mark style="background-color: lightblue">US 01.11.04 As a guest, I want to add, update, or remove my profile image.</mark> -->
 
-**Campsite Owner:**
+US 01.12.01 As a guest, I want to leave a rating of the hotel I stayed in.
 
-US 02.01.01 As a campsite owner, I want to register my campsite with the app.
+<!-- <mark style="background-color: lightblue">US 01.12.02 As a guest, I want to post a review for a hotel.</mark> -->
 
-US 02.01.02 As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags.
+**Hotel Staff:**
 
-US 02.01.03 As a campsite owner, I want to update details about my campsite.
+US 02.01.01 As hotel staff, I want to check in a guest.
 
-US 02.01.04 As a campsite owner, I want to view details of my campsite.
+US 02.01.02 As hotel staff, I want to check out a guest.
 
-US 02.02.01 As a campsite owner, I want the system to generate a unique QR code that links to the campsite details.
+US 02.02.01 As hotel staff, I want to send notifications to guests.
 
-US 02.03.01 As a campsite owner, I want to view a list of my campsites.
+US 02.03.01 As hotel staff, I want to view all guest profiles.
 
-US 02.04.01 As a campsite owner, I want to list my campsite in a lottery for a certain period.
+US 02.03.02 As hotel staff, I want to update guest profile information.
 
-US 02.04.02 As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period.
+US 02.04.01 As hotel staff, I want to update room status.
 
-US 02.04.03 As a campsite owner, I want to set a registration period.
+US 02.04.02 As hotel staff, I want to set a room's status to clean, occupied, dirty, or out of service.
 
-US 02.04.04 As a campsite owner, I want to set a booking period.
+US 02.04.03 As hotel staff, I want to view all rooms.
 
-US 02.04.05 As a campsite owner, I want to set the number of lottery winners.
+US 02.04.04 As hotel staff, I want to see which rooms are ready for guests based on room status.
 
-US 02.04.06 As a campsite owner, I want to update my campsite lottery listing.
+US 02.05.01 As hotel staff, I want to assign a room to a guest before they check in.
 
-US 02.04.07 As a campsite owner, I want to optionally set a capacity for my lottery waitlist.
+US 02.06.01 As hotel staff, I want to see reservations for guests arriving on a selected date.
 
-<mark style="background-color: lightblue">US 02.04.08 As a campsite owner, I want be able to list multiple campsites with other campsite owners in a lottery for a certain period.</mark>
+US 02.06.02 As hotel staff, I want to see all reservations.
 
-US 02.05.01 As a campsite owner, I want the system to automatically draw winners after the registration period ends.
+US 02.06.03 As hotel staff, I want to filter reservations by incoming, outgoing, cancelled, or past.
 
-US 02.06.01 As a campsite owner, I want to view the currently booked dates for my campsite.
+US 02.07.01 As hotel staff, I want to use my staff profile to act as a guest.
 
-US 02.07.01 As a campsite owner, I want to view a list of active reservations.
+US 02.08.01 As hotel staff, I want to add hotel information.
 
-US 02.07.02 As a campsite owner, I want to view a list of past reservations.
+US 02.08.02 As hotel staff, I want to update hotel information and images.
 
-US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
+US 02.09.01 As hotel staff, I want to add hotel rooms.
 
-US 02.08.01 As a campsite owner, I want to reject a reservation.
+US 02.09.02 As hotel staff, I want to update hotel room information and images.
 
-US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
+US 02.09.03 As hotel staff, I want to remove hotel rooms.
 
-US 02.10.01 As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery.
+US 02.10.01 As hotel staff, I want to create a room lottery for selected dates.
 
-US 02.10.02 As a campsite owner, I want to view a list of all notifications I have sent.
+US 02.10.02 As hotel staff, I want to set when guests can enter the lottery.
 
-US 02.11.01 As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation.
+US 02.10.03 As hotel staff, I want to set when lottery winners can reserve a room.
 
-US 02.12.01 As a campsite owner, I want to message a user who is reserving my campsite.
+US 02.10.04 As hotel staff, I want to set how many guests can win the lottery.
+
+US 02.10.05 As hotel staff, I want the system to automatically select winners after the entry period ends.
+
+US 02.10.06 As hotel staff, I want to view the guests who entered the lottery.
+
+US 02.10.07 As hotel staff, I want to view the lottery winners.
+
+US 02.11.01 As hotel staff, I want the system to generate a unique QR code that links to the hotel or room details.
 
 **Admin:**
 
-US 03.01.01 As an admin, I want to remove registered campsites.
+US 03.01.01 As an admin, I want to remove registered hotels.
 
 US 03.02.01 As an admin, I want to remove profiles.
 
 US 03.03.01 As an admin, I want to remove images.
 
-US 03.04.01 As an admin, I want to browse campsites.
+US 03.04.01 As an admin, I want to view all hotels.
 
-US 03.05.01 As an admin, I want to browse profiles.
+US 03.05.01 As an admin, I want to view all profiles.
 
-US 03.06.01 As an admin, I want to browse uploaded images so I can remove them if necessary.
+US 03.06.01 As an admin, I want to view uploaded images so I can remove them if necessary.
 
-US 03.07.01 As an admin, I want to remove campsite owners that violate app policy.
+US 03.07.01 As an admin, I want to remove hotel staff who violate app policy.
 
 US 03.08.01 As an admin, I want to review logs of all notifications.
 
-<mark style="background-color: lightblue">US 03.09.01 As an admin, I want to remove campsite ratings that violate app policy.</mark>
+<!-- <mark style="background-color: lightblue">US 03.09.01 As an admin, I want to remove hotel ratings that violate app policy.</mark>
 
-<mark style="background-color: lightblue">US 03.10.01 As an admin, I want to remove campsite reviews that violate app policy.</mark>
+<mark style="background-color: lightblue">US 03.10.01 As an admin, I want to remove hotel reviews that violate app policy.</mark> -->
 
-US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
-
-US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
+US 03.11.01 As an admin, I want to use my admin profile to act as hotel staff or a guest.
 
 **WOW Factor:**
 
-As a bonus 2% to your overall course grade, project teams are able to complete a “wow factor” that differentiates their project from other teams.
-This is an optional component and you can still receive 100% in the course even if you do not complete this.
-Some sample ideas of additions to the project are provided below.
-If you have a different idea than one of the suggestions below then you must approve it with your mentor TA first before working on the feature.
+1. Guest Loyalty System
+    - Guests can earn points for completed stays.
+    - Guests can view their loyalty rank, points, and perks.
+    - Guests can see how many points they need to reach the next rank.
+    - Guests can receive benefits such as discounts or room upgrades based on their loyalty rank.
 
-1. Reservation map
-    - Entrants can view a map of their past and active reservations.
+2. Event / Group Booking System
+    - Guests can request a block of rooms for events such as weddings, conferences, sports teams, or large group trips.
+    - Hotel staff can approve, reject, or modify group booking requests.
+    - Guests can view the status of their group booking request.
 
-2. Match score
-    - Campsites can be ranked using a match score based on the entrant's filters.
+3. Advanced Messaging System
+    - Guests and hotel staff can exchange messages about reservations, check-in questions, and room requests.
+    - Hotel staff can exchange internal messages, such as front desk messages to maintenance.
+    - Message logs can be reviewed by admins.
 
-3. Map view
-    - Entrants can view campsites on a map within a selected radius from their device location.
+4. Advanced Review System
+    - Guests can reply to hotel reviews.
+    - Guests can react to hotel reviews.
 
-4. Advanced review system
-    - Entrants can reply to reviews in threads.
-    - Entrants can react to reviews.
+5. Accessibility Mode
+    - Guests can use colour blind mode.
+    - Guests can adjust font, button, and UI component size.
+    - Guests can use simplified layouts for easier navigation.
 
-5. Featured carousel
-    - Entrants can view a carousel of featured campsites based on their preferences.
+6. Housekeeping Workflow Dashboard
+    - Hotel staff can view rooms grouped by cleaning status.
+    - Hotel staff can assign cleaning tasks to housekeeping staff.
+    - Room status can update in real time as rooms move from dirty to being cleaned to clean.
 
-6. Accessibility mode
-    - Color blind mode.
-    - Adjustable font, button, and UI component size.
+7. Advanced Analytics Dashboard
+    - Hotel staff can view analytics such as occupancy rate, revenue, cancellation count, room status counts, and reservation trends.
 
-7. Messaging system
-    - Entrants and campsite owners can exchange messages about reservations. 
