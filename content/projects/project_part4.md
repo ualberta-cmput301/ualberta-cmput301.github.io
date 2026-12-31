@@ -1,5 +1,5 @@
 Title: Project Part 4
-date: 2026-06-04
+date: 2026-12-30
 tags: projects, teams, grading
 authors: Abram Hindle, Michelle Deng, Raj Prasad
 status: published
@@ -50,8 +50,22 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 9. **Demonstration:**
 Present an engaging demo. The final demo of your final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo. During the last week of labs you and your team will present this demo in less than 5 minutes to the entire lab. It will be your app live, with your team members. No videos, audio, or powerpoint. Just your live app. Make backup videos of the functionality in case your demo fails. Practice your demo in the lab room ahead of time. Make sure you can present your app by testing the projector and your devices the week before. All teams should participate and be present. Aim for live presentation in 5 minutes. Do not leave early.
 
-10. **Tool Use:**
-Regular and consistent use of GitHub by all team members to share files for the project deliverables, to effectively track issues, and to manage tasks.
+10. **Process and Collaboration:**
+
+All team members must participate meaningfully, with evidence of individual contributions documented through GitHub activity and demonstrated during sprint reviews with their TA mentor.
+
+Teams must use GitHub consistently to share deliverables, track issues, and manage tasks. Team members must regularly review each other's work, including code and other project deliverables, and address any feedback. Evidence of these reviews should be documented on GitHub.
+
+Sprint reviews are at the heart of the process: each team member must demonstrate tangible progress and be able to explain their individual contributions, including work completed with the assistance of AI tools.
+
+**AI Use:** Students must follow the course syllabus regarding the citation and acknowledgment of AI-generated content. All AI transcripts related to the project must be recorded and stored (as JSON/markdown), shared with team members, and made available to the TA mentor upon request.
+
+Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human-readable. Excessively verbose or unreviewed AI-generated content is not acceptable. Students must be able to explain and provide evidence of their understanding and contributions during sprint reviews.
+
+**Students are responsible for providing evidence of their contributions and demonstrating an understanding of the work they submit.** An inability to provide sufficient evidence or explain submitted work may result in an unsatisfactory evaluation for this deliverable.
+
+***An unsatisfactory evaluation for this deliverable may result in an unsatisfactory evaluation for the entire project part.***
+
 There must be consistency across the deliverables at this checkpoint.
 
 The evaluation of this project part will also include a component called "relative quality". This is used to differentiate projects that meet the minimum from projects that go "the extra mile".

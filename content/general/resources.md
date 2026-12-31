@@ -36,9 +36,16 @@ If you find broken links, please file a GitHub issue.
 
 You already paid for these full e-textbooks with your tuition!
 
+* [Book: UML Distilled, Third Edition](https://learning.oreilly.com/library/view/uml-distilled-a/0321193687/) 
+* [Book: The Elements of UML 2.0 Style](https://scottambler.com/the-elements-of-uml-2-0-style/) 
 * [Book: Developing applications with Java and UML](https://login.ezproxy.library.ualberta.ca/login?url=https://go.oreilly.com/university-of-alberta/library/view/-/0201702525/?ar)
 * [Book: Java Design: Objects, UML and Process](https://login.ezproxy.library.ualberta.ca/login?url=https://go.oreilly.com/university-of-alberta/library/view/-/0201750449/?ar)
 * [Book: Object-oriented design with UML and Java](https://login.ezproxy.library.ualberta.ca/login?url=https://ebookcentral.proquest.com/lib/ualberta/detail.action?docID=297134)
+
+# Kotlin
+
+* [Book: Kotlin in Action, Second Edition](https://www.oreilly.com/library/view/kotlin-in-action/9781617299605/)
+* [Book: Head First Kotlin](https://www.oreilly.com/library/view/head-first-kotlin/9781491996683/) 
 
 # Java
 
